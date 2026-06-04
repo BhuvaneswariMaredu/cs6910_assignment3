@@ -2,8 +2,12 @@
 
 ## Authors
 
-* Name: M. BHUVANESWARI
+* Name: 1. M. BHUVANESWARI
 * Roll Number: 25VV1D8806
+* Name: 2. SRAVANI
+* Roll Number: 25VV1D8807
+*  Name: V. RAMYA
+* Roll Number: 25VV1D8814
 
 ## Course Information
 
