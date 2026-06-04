@@ -6,7 +6,7 @@
 * 5VV1D8806
 * 2. SRAVANI
 * 25VV1D8807
-* V. RAMYA
+* 3. V. RAMYA
 * 25VV1D8814
 
 ## Course Information
